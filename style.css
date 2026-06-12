@@ -1,0 +1,20 @@
+body{
+    background-image: url(campeaodomundo.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+*{
+    border: 0px;
+    padding: 0px;
+}
+h3{
+    color: white;    
+}
+header h1{
+    text-align: center;
+    color: white;
+    font-family: 'Dancing Script';
+}
